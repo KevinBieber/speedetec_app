@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Speedetec</string>
+    <string name="listening_notification_title">正在监听语音</string>
+    <string name="listening_notification_text">检测到说话时会自动录音并转写</string>
+    <string name="channel_name">语音监听</string>
+</resources>
